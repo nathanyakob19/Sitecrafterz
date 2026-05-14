@@ -1,6 +1,7 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "short_name": "SiteCrafterz",
+  "name": "SiteCrafterz | Web, Mobile and Desktop App Studio",
+  "description": "SiteCrafterz builds polished web apps, mobile apps, desktop apps, portfolio websites, and landing pages.",
   "icons": [
     {
       "src": "favicon.ico",
@@ -20,6 +21,6 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "theme_color": "#062e35",
+  "background_color": "#f8fbf5"
 }

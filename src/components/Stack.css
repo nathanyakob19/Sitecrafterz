@@ -1,0 +1,96 @@
+.stack-container {
+  height: min(560px, 78vw);
+  margin: 0 auto;
+  perspective: 1200px;
+  position: relative;
+  width: min(430px, 82vw);
+}
+
+.card-rotate,
+.card-rotate-disabled {
+  cursor: grab;
+  inset: 0;
+  position: absolute;
+  transform-style: preserve-3d;
+}
+
+.card-rotate-disabled {
+  cursor: pointer;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid rgba(255, 194, 71, 0.28);
+  border-radius: 18px;
+  box-shadow: 0 24px 60px rgba(6, 46, 53, 0.28);
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.stack-card-content {
+  display: grid;
+  grid-template-rows: minmax(68%, 1fr) auto;
+  height: 100%;
+}
+
+.stack-card-image {
+  background-position: center;
+  background-size: cover;
+  min-height: 0;
+  position: relative;
+}
+
+.stack-card-image::after {
+  background: linear-gradient(180deg, rgba(6, 46, 53, 0.08), rgba(6, 46, 53, 0.54));
+  content: '';
+  inset: 0;
+  position: absolute;
+}
+
+.stack-card-copy {
+  background: #ffffff;
+  color: #092f36;
+  display: flex;
+  justify-content: center;
+  padding: 14px 18px 18px;
+}
+
+.stack-card-copy span {
+  color: #ffc247;
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 900;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.stack-card-copy h3 {
+  font-size: 1.28rem;
+  margin-bottom: 6px;
+}
+
+.stack-card-copy p {
+  color: #5f7576;
+  line-height: 1.55;
+  margin-bottom: 0;
+}
+
+.stack-card-link {
+  background: #ffc247;
+  border-radius: 999px;
+  color: #062e35;
+  display: inline-flex;
+  font-size: 0.88rem;
+  font-weight: 900;
+  margin-top: 0;
+  padding: 9px 12px;
+}
+
+@media (max-width: 640px) {
+  .stack-container {
+    height: 430px;
+    width: min(330px, 84vw);
+  }
+}

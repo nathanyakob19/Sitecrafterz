@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <title>Redirecting | SiteCrafterz</title>
+    <script>
+      var parts = window.location.pathname.split('/').filter(Boolean);
+      var route = parts.length ? '/' + parts[parts.length - 1] : '/';
+      window.location.replace('./?redirect=' + encodeURIComponent(route) + window.location.hash);
+    </script>
+  </head>
+  <body>
+    Redirecting to SiteCrafterz...
+  </body>
+</html>
